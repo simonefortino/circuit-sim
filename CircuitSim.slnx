@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CircuitSim.Cli/CircuitSim.Cli.csproj" />
+  <Project Path="CircuitSim.Core/CircuitSim.Core.csproj" />
+</Solution>
