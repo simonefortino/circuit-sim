@@ -1,3 +1,5 @@
+using CircuitSim.Core.Exceptions;
+
 namespace CircuitSim.Core;
 
 public class Resistor : Component
@@ -7,6 +9,7 @@ public class Resistor : Component
     public Resistor(string name, int nodeA, int nodeB, double resistance)
         : base(name, nodeA, nodeB)
     {
+        
         Resistance = resistance;
     }
     
