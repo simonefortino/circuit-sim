@@ -23,7 +23,7 @@ public class VoltageSource : Component
         // Morsetto positivo (+): la corrente incognita entra nel bilancio del nodo
         if (NodeA > 0)
         {
-            matrixA[NodeA - 1, k] += 1.0;
+            matrixA[NodeA - 1, k] += 1.0; 
             matrixA[k, NodeA - 1] += 1.0;
         }
 

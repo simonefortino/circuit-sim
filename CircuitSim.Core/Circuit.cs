@@ -42,4 +42,11 @@ public class Circuit
 
         return (matrixA, vectorZ);
     }
+    
+    // Risolve il circuito in corrente continua (DC) e restituisce il vettore risultato x
+    public double[] SolveDC()
+    {
+        var (matrixA, vectorZ) = BuildSystem();
+        return LinearSolver.Solve(matrixA, vectorZ);
+    }
 }
