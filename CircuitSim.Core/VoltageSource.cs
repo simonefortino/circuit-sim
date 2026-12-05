@@ -10,7 +10,10 @@ public class VoltageSource : Component
     public VoltageSource(string name, int nodeA, int nodeB, double voltage, int sourceIndex)
         : base(name, nodeA, nodeB)
     {
+        if (double.IsNaN(voltage) || !double.IsFinite(voltage)) throw  new ArgumentOutOfRangeException(nameof(voltage));
         Voltage = voltage;
+        
+        if (sourceIndex < 0) throw new ArgumentOutOfRangeException(nameof(sourceIndex));
         SourceIndex = sourceIndex;
     }
 

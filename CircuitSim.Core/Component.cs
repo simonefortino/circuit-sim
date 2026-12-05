@@ -8,7 +8,15 @@ public abstract class Component
     
     protected Component(string name, int nodeA, int nodeB)
     {
+        // check se name è null
+        if (name is null || name.IsWhiteSpace())
+            throw new ArgumentNullException(name);
+        
         Name = name;
+        
+        // check se i nodi sono uguali
+        if (nodeA == nodeB) throw new ArgumentException("Node A and Node B cannot be the same");
+        if (nodeA < 0 || nodeB < 0) throw new ArgumentOutOfRangeException();
         NodeA = nodeA;
         NodeB = nodeB;
     }
